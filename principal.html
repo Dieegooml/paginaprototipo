@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Espacio Virtual TECSUP - Prototipo</title>
+
+  <style>
+    body {
+      background: radial-gradient(circle at center, #1e1e1e 60%, #0f0f0f);
+      color: white;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #00bfa5;
+      font-size: 28px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 16px;
+      color: #d9d9d9;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 40px;
+      padding: 20px;
+    }
+
+    /* Imagen principal en lugar del modelo 3D */
+    .imagen-prototipo {
+      width: 600px;
+      height: 450px;
+      border-radius: 15px;
+      border: 2px solid #00bfa5;
+      background-color: #101010;
+      box-shadow: 0 0 25px rgba(0, 191, 165, 0.4);
+      object-fit: cover;
+    }
+
+    .descripcion {
+      max-width: 500px;
+      text-align: justify;
+      line-height: 1.6;
+      font-size: 16px;
+      color: #d9d9d9;
+      margin-top: auto;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 14px;
+      color: #888;
+      padding-bottom: 20px;
+    }
+
+    @media (max-width: 1000px) {
+      main {
+        flex-direction: column;
+        align-items: center;
+      }
+      .imagen-prototipo {
+        width: 90%;
+        height: auto;
+      }
+      .descripcion {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Espacio Virtual Institucional TECSUP</h1>
+    <p>Visualiza el prototipo del entorno donde se mostrarán los proyectos de innovación.</p>
+  </header>
+
+  <main>
+    <!-- Imagen del prototipo -->
+    <img src="captura.png" alt="Prototipo del Espacio Virtual TECSUP" class="imagen-prototipo">
+
+    <!-- Descripción -->
+    <div class="descripcion">
+      <p>
+        El <strong>Espacio Virtual Institucional de TECSUP</strong> es un proyecto orientado a la difusión de la innovación tecnológica desarrollada dentro de la institución.
+        Consiste en un entorno digital que recrea los espacios académicos de TECSUP, donde se pueden visualizar, recorrer e interactuar con los diferentes prototipos y proyectos elaborados por los estudiantes de diversas carreras.
+      </p>
+      <p>
+        Su principal objetivo es acercar a las empresas externas, docentes y visitantes a los proyectos de innovación de manera dinámica y moderna, eliminando las limitaciones físicas de las ferias o exposiciones presenciales.
+      </p>
+      <p>
+        El proyecto se desarrolla utilizando tecnologías de modelado y visualización 3D, como <strong>Unity</strong> y <strong>WebGL</strong>, junto con herramientas web que permiten su acceso desde navegadores convencionales sin necesidad de instalación adicional.
+      </p>
+      <p>
+        Gracias a su diseño modular, el espacio virtual puede actualizarse continuamente con nuevos proyectos, convirtiéndose en un <strong>centro virtual permanente de innovación</strong> para TECSUP, que fortalece la vinculación entre los estudiantes y el sector empresarial.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Proyecto desarrollado por: Diego, Kevin, Verónica y Fátima</p>
+  </footer>
+</body>
+</html>
